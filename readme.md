@@ -44,7 +44,21 @@ TVlogo/
 
 通过 Cloudflare Pages 部署后，可以直接使用 CDN 地址调用台标。
 
-**调用格式：**
+**🌍访问地址：**
+
+```url
+tvlogo.gaoops.top/{name}.png
+```
+
+**项目config中的配置方法：**
+
+```config.ini
+logo_url = https://tvlogo.gaoops.top
+logo_type = png
+open_subscribe_logo = False
+```
+
+**自己部署调用格式：**
 
 ```text
 https://你的域名/png/图片名称.png
